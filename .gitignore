@@ -1,0 +1,22 @@
+# Terraform state and local files — never commit these
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/*.tfvars
+!terraform/terraform.tfvars.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Airflow local artifacts
+airflow.db
+airflow.cfg
+logs/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
